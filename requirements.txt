@@ -3,7 +3,7 @@ colorama==0.4.6
 distro==1.8.0
 openai==0.27.2
 playsound==1.2.2
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 pyyaml==6.0
 PyPDF2
 python-docx
@@ -18,7 +18,7 @@ duckduckgo-search==3.0.2
 google-api-python-client #(https://developers.google.com/custom-search/v1/overview)
 pinecone-client==2.2.1
 redis
-orjson==3.8.10
+orjson==3.11.6
 Pillow
 selenium==4.1.4
 webdriver-manager
@@ -36,7 +36,7 @@ numpy
 pre-commit
 black
 isort
-gitpython==3.1.31
+gitpython==3.1.50
 auto-gpt-plugin-template @ git+https://github.com/Significant-Gravitas/Auto-GPT-Plugin-Template@0.1.0
 mkdocs
 pymdown-extensions
